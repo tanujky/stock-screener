@@ -1,0 +1,135 @@
+symbol,name,sector
+RELIANCE,Reliance Industries,Energy
+TCS,Tata Consultancy Services,IT
+HDFCBANK,HDFC Bank,Banking
+INFY,Infosys,IT
+ICICIBANK,ICICI Bank,Banking
+BHARTIARTL,Bharti Airtel,Telecom
+SBIN,State Bank of India,Banking
+LICI,Life Insurance Corp,Insurance
+HINDUNILVR,Hindustan Unilever,FMCG
+ITC,ITC,FMCG
+LT,Larsen & Toubro,Infra / Capital Goods
+BAJFINANCE,Bajaj Finance,NBFC
+HCLTECH,HCL Technologies,IT
+MARUTI,Maruti Suzuki,Auto
+SUNPHARMA,Sun Pharma,Pharma
+KOTAKBANK,Kotak Mahindra Bank,Banking
+TITAN,Titan Company,Consumer
+AXISBANK,Axis Bank,Banking
+NTPC,NTPC,Power / Utility
+ULTRACEMCO,UltraTech Cement,Cement
+ASIANPAINT,Asian Paints,Paints
+ONGC,ONGC,Energy
+POWERGRID,Power Grid Corp,Power / Utility
+M&M,Mahindra & Mahindra,Auto
+TATAMOTORS,Tata Motors,Auto
+BAJAJFINSV,Bajaj Finserv,NBFC
+ADANIENT,Adani Enterprises,Conglomerate
+ADANIPORTS,Adani Ports,Ports
+COALINDIA,Coal India,Mining
+NESTLEIND,Nestle India,FMCG
+JSWSTEEL,JSW Steel,Metals
+TATASTEEL,Tata Steel,Metals
+WIPRO,Wipro,IT
+TECHM,Tech Mahindra,IT
+HINDALCO,Hindalco,Metals
+GRASIM,Grasim Industries,Cement
+CIPLA,Cipla,Pharma
+DRREDDY,Dr Reddys Labs,Pharma
+EICHERMOT,Eicher Motors,Auto
+HEROMOTOCO,Hero MotoCorp,Auto
+BAJAJ-AUTO,Bajaj Auto,Auto
+BRITANNIA,Britannia,FMCG
+DIVISLAB,Divi's Laboratories,Pharma
+APOLLOHOSP,Apollo Hospitals,Healthcare
+TATACONSUM,Tata Consumer,FMCG
+BPCL,BPCL,Energy
+IOC,Indian Oil,Energy
+GAIL,GAIL India,Energy
+SBILIFE,SBI Life,Insurance
+HDFCLIFE,HDFC Life,Insurance
+INDUSINDBK,IndusInd Bank,Banking
+UPL,UPL,Agrochemicals
+SHRIRAMFIN,Shriram Finance,NBFC
+PIDILITIND,Pidilite Industries,Chemicals
+DABUR,Dabur India,FMCG
+GODREJCP,Godrej Consumer,FMCG
+HAVELLS,Havells India,Cables & Electricals
+SIEMENS,Siemens India,Capital Goods
+ABB,ABB India,Capital Goods
+BEL,Bharat Electronics,Defence
+HAL,Hindustan Aeronautics,Defence
+IRCTC,IRCTC,Railways / PSU
+IRFC,Indian Railway Finance,NBFC
+RVNL,Rail Vikas Nigam,Railways / PSU
+NBCC,NBCC (India),Infra / PSU
+GRSE,Garden Reach Shipbuilders,Defence
+MAZDOCK,Mazagon Dock,Defence
+COCHINSHIP,Cochin Shipyard,Defence
+BDL,Bharat Dynamics,Defence
+POLYCAB,Polycab India,Cables & Electricals
+KEI,KEI Industries,Cables & Electricals
+RRKABEL,R R Kabel,Cables & Electricals
+CAPLIPOINT,Caplin Point,Pharma
+INDIAMART,IndiaMART InterMESH,Internet
+WAAREEENER,Waaree Energies,Renewables
+SUZLON,Suzlon Energy,Renewables
+TATAPOWER,Tata Power,Power / Utility
+ADANIGREEN,Adani Green,Renewables
+NHPC,NHPC,Power / Utility
+SJVN,SJVN,Power / Utility
+PFC,Power Finance Corp,NBFC
+RECLTD,REC Ltd,NBFC
+BANKBARODA,Bank of Baroda,Banking
+PNB,Punjab National Bank,Banking
+CANBK,Canara Bank,Banking
+IDFCFIRSTB,IDFC First Bank,Banking
+FEDERALBNK,Federal Bank,Banking
+CHOLAFIN,Cholamandalam Investment,NBFC
+MUTHOOTFIN,Muthoot Finance,NBFC
+BAJAJHLDNG,Bajaj Holdings,NBFC
+JIOFIN,Jio Financial,NBFC
+ZOMATO,Eternal (Zomato),Internet
+PAYTM,Paytm,Fintech
+NYKAA,Nykaa,Internet
+DMART,Avenue Supermarts,Retail
+TRENT,Trent,Retail
+VBL,Varun Beverages,FMCG
+MOTHERSON,Samvardhana Motherson,Auto Ancillary
+BOSCHLTD,Bosch India,Auto Ancillary
+MRF,MRF,Tyres
+APOLLOTYRE,Apollo Tyres,Tyres
+ASHOKLEY,Ashok Leyland,Auto
+TVSMOTOR,TVS Motor,Auto
+LTIM,LTIMindtree,IT
+PERSISTENT,Persistent Systems,IT
+COFORGE,Coforge,IT
+MPHASIS,Mphasis,IT
+OFSS,Oracle Financial Services,IT
+LUPIN,Lupin,Pharma
+TORNTPHARM,Torrent Pharma,Pharma
+ALKEM,Alkem Labs,Pharma
+MANKIND,Mankind Pharma,Pharma
+MAXHEALTH,Max Healthcare,Healthcare
+FORTIS,Fortis Healthcare,Healthcare
+AMBUJACEM,Ambuja Cements,Cement
+SHREECEM,Shree Cement,Cement
+ACC,ACC,Cement
+DALBHARAT,Dalmia Bharat,Cement
+VEDL,Vedanta,Metals
+NMDC,NMDC,Mining
+HINDZINC,Hindustan Zinc,Metals
+JINDALSTEL,Jindal Steel,Metals
+SAIL,SAIL,Metals
+NATIONALUM,National Aluminium,Metals
+DLF,DLF,Real Estate
+GODREJPROP,Godrej Properties,Real Estate
+OBEROIRLTY,Oberoi Realty,Real Estate
+PRESTIGE,Prestige Estates,Real Estate
+INDIGO,IndiGo (InterGlobe),Aviation
+CONCOR,Container Corp,Logistics
+TRANSRAIL,Transrail Lighting,Power T&D
+DYCL,Dynamic Cables,Cables & Electricals
+NEWGEN,Newgen Software,IT / Software
+SHARDACROP,Sharda Cropchem,Agrochemicals

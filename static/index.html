@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Retracement Stock Screener — Personal</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <h1>Retracement Stock Screener</h1>
+  <p class="sub">Quality Indian stocks below 52-week highs, ranked by recovery score.
+     Golden-crossover (50-DMA vs 200-DMA) signals included. Personal use.</p>
+  <div class="toolbar">
+    <button id="btn-seed" class="active">Seed data (22 Dec 2026)</button>
+    <button id="btn-live">Fetch live (Yahoo)</button>
+    <button id="btn-universe">Scan full universe live</button>
+    <span id="status"></span>
+  </div>
+  <div class="toolbar">
+    <label>Sector <select id="f-sector"><option value="">All</option></select></label>
+    <label>Min fall from 52W high % <input id="f-fall" type="number" value="0" min="0" max="90" step="5"></label>
+    <label><input id="f-golden" type="checkbox"> Golden crossover / above 200-DMA only</label>
+    <label><input id="f-multi" type="checkbox"> Multibagger candidates only</label>
+    <label>Sort <select id="f-sort">
+      <option value="score">Score</option><option value="fall">Fall %</option>
+      <option value="pe">P/E (low first)</option><option value="roe">ROE</option>
+    </select></label>
+    <input id="add-symbol" placeholder="Add NSE symbol e.g. DMART">
+    <button id="btn-add">Add</button>
+  </div>
+</header>
+
+<main>
+  <section id="cards"></section>
+
+  <section id="detail" hidden>
+    <button id="detail-close">← Back to list</button>
+    <div id="detail-body"></div>
+    <canvas id="chart" width="960" height="360"></canvas>
+    <p class="legend"><span class="sw price"></span>Price
+      <span class="sw dma50"></span>50-DMA <span class="sw dma200"></span>200-DMA
+      <span class="sw cross"></span>Crossover</p>
+  </section>
+
+  <section id="alloc">
+    <h2>Allocation calculator</h2>
+    <p>Enter an amount; allocation follows score with per-stock caps
+       (core 10%, mid 7%, high-risk 4%), 25% sector cap, 15% cash reserve.
+       Accumulate in 3–4 staggered tranches over 3–6 months.</p>
+    <input id="alloc-amount" type="number" value="500000" step="10000">
+    <button id="btn-alloc">Calculate</button>
+    <table id="alloc-table"></table>
+  </section>
+
+  <section id="traps">
+    <h2>Rejected value traps (from seed research)</h2>
+    <ul id="trap-list"></ul>
+  </section>
+</main>
+
+<footer>
+  <p><strong>Disclaimer:</strong> Personal research tool. Not SEBI-registered
+  investment advice. Scores are a transparent heuristic, not a guarantee of
+  returns. Seed data is dated 22 Dec 2026 close and is not live; live data
+  comes from unofficial Yahoo Finance endpoints and may be delayed or wrong.
+  Verify fundamentals on Screener.in / NSE filings before investing.</p>
+</footer>
+<script src="/static/app.js"></script>
+</body>
+</html>

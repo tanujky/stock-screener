@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+data/cache/
+data/custom_symbols.json
+.env
+.DS_Store
