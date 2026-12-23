@@ -52,6 +52,34 @@ Open http://127.0.0.1:8765
 Options: `python3 app.py --port 9000 --host 127.0.0.1`
 Environment: `PORT`, `CACHE_TTL_SECONDS` (default 21600 = 6h).
 
+## GitHub Pages version (use from any browser, no server)
+
+A fully client-side version lives in `docs/` (`index.html`, `app.js`,
+`style.css`): same scoring engine ported to JavaScript, seed dataset
+embedded and labelled "22 Dec 2026 close, not live", and a **Live refresh**
+button that fetches Yahoo Finance chart data directly from your browser to
+update price, 52W high/low, retracement and 50/200-DMA golden-crossover
+status. Fundamentals stay seed-based (no free browser API). You can also
+add a custom NSE symbol (live history only, fundamentals marked
+unavailable). If Yahoo blocks the browser request (CORS/network), the page
+says so clearly and keeps showing seed data.
+
+### Enable it
+
+1. On GitHub, open the repository → **Settings → Pages**.
+2. Under "Build and deployment", choose **Deploy from a branch**.
+3. Branch: `main`, folder: `/docs`. Save.
+4. After a minute the site is live at
+   **https://tanujky.github.io/-stock-screener/**
+   (the repo name currently starts with a dash; if you rename the repo to
+   `stock-screener`, the URL becomes
+   **https://tanujky.github.io/stock-screener/**).
+
+> **Private repo note:** GitHub Pages from a **private** repository requires
+> a paid plan (GitHub Pro / Team / Enterprise). On the free plan, Pages only
+> works if the repository is **public** — anyone could then view the code
+> and the site. Decide accordingly before enabling.
+
 ## How scoring works (summary)
 
 100-point score, six components (full method in `docs/SCORING.md`):
@@ -92,7 +120,8 @@ fetcher.py        Yahoo Finance fetching + cache
 seed_data.py      22 Dec 2026 research seed dataset (labelled, not live)
 static/           dashboard frontend (HTML/CSS/JS, canvas chart)
 data/universe.csv editable symbol universe
-docs/             architecture, scoring methodology, data sources
+docs/             GitHub Pages static site (index.html/app.js/style.css)
+                  + architecture, scoring methodology, data sources
 tests/            unit tests
 ```
 
